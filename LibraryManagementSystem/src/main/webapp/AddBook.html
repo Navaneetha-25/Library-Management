@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Book</title>
+</head>
+<body>
+<form method="post" action="MainServlet">
+<h2>Add Book Page</h2>
+<label>ISBN Number </label>
+<input type="text" name="isbn">
+<label>Book Name</label>
+<input type="text" name="bookName">
+<label>Book Type</label>
+<select name="bookType">
+<option value="G">General</option>
+<option value="T">Technical</option>
+</select>
+<label>Author Name</label>
+<select name="authorName">
+<option value="Robin Sharma">Robin Sharma</option>
+<option value="R.K.Narayanan">R.K.Narayanan</option>
+<option value="Paulo Coelho">Paulo Coelho</option>
+</select>
+<label>Book Cost</label>
+<input type="number" name="cost">
+<input type="submit" name="operation" value="AddBook">
+</form>
+</body>
+</html>
